@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .project {
+                page-break-inside: avoid;
+            }
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1a1a1a;
+            margin: 0;
+            padding: 40px;
+            background: #ffffff;
+        }
+        
+        .header {
+            text-align: left;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+        .header-content h1 {
+            margin: 0;
+            color: #111827;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+        .header-content h3 {
+            margin: 5px 0 0 0;
+            color: #3b82f6;
+            font-weight: 500;
+            font-size: 1.2rem;
+        }
+        
+        .section-title {
+            font-size: 1.4rem;
+            color: #111827;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+        .skill-tag {
+            background: #f3f4f6;
+            color: #374151;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .project {
+            margin-bottom: 40px;
+        }
+        .project h3 {
+            margin: 0 0 5px 0;
+            color: #111827;
+            font-size: 1.3rem;
+        }
+        .tech-stack {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        .project-desc {
+            margin-bottom: 20px;
+            line-height: 1.6;
+            color: #4b5563;
+            font-size: 0.95rem;
+        }
+        
+        .images-container {
+            display: flex;
+            gap: 20px;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+        }
+
+        /* iPhone Frame */
+        .iphone-frame {
+            width: 140px;
+            height: 300px;
+            border: 6px solid #1a1a1a;
+            border-radius: 20px;
+            position: relative;
+            background-color: #000;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: inline-block;
+        }
+        .iphone-frame .dynamic-island {
+            position: absolute;
+            top: 6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 15px;
+            background-color: #000;
+            border-radius: 10px;
+            z-index: 10;
+        }
+        .iphone-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+
+        /* MacBook Frame */
+        .macbook-wrapper {
+            width: 100%;
+            max-width: 500px;
+        }
+        .macbook-frame {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            border: 2px solid #e5e7eb;
+            border-top: 14px solid #f3f4f6;
+            border-radius: 6px 6px 0 0;
+            position: relative;
+            background-color: #fff;
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+            border-bottom: 10px solid #e5e7eb;
+            overflow: hidden;
+        }
+        .macbook-frame::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 5px;
+            background: #d1d5db;
+            border-radius: 0 0 5px 5px;
+        }
+        .mac-header {
+            position: absolute;
+            top: -10px;
+            left: 6px;
+            display: flex;
+            gap: 4px;
+        }
+        .mac-header .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+        }
+        .dot.close { background: #ff5f56; }
+        .dot.min { background: #ffbd2e; }
+        .dot.max { background: #27c93f; }
+        .macbook-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-content">
+            <h1>Professional Portfolio</h1>
+            <h3>Full-Stack Engineer & Mobile App Developer</h3>
+        </div>
+    </div>
+
+    <div>
+        <h2 class="section-title">Core Expertise</h2>
+        <div class="skills-list">
+            <span class="skill-tag">Flutter & Dart</span>
+            <span class="skill-tag">React Native (Expo)</span>
+            <span class="skill-tag">Kotlin (Android Native)</span>
+            <span class="skill-tag">C# & .NET WPF</span>
+            <span class="skill-tag">Firebase & Supabase</span>
+            <span class="skill-tag">Node.js & REST APIs</span>
+        </div>
+    </div>
+
+    <div>
+        <h2 class="section.title">Featured Projects</h2>
+        
+        <!-- Saler -->
+        <div class="project">
+            <h3>Saler Marketplace (Mobile & Web Ecosystem)</h3>
+            <div class="tech-stack">Technologies: Flutter, React/Vite, Firebase, Supabase</div>
+            <div class="project-desc">
+                A comprehensive food delivery and restaurant management ecosystem. Features a modern consumer-facing Flutter mobile application for ordering, and Vite/React web dashboards for restaurant owners. Integrated with Firebase and Supabase for real-time updates and scalable data storage.
+            </div>
+            <div class="images-container">
+                <div class="iphone-frame">
+                    <div class="dynamic-island"></div>
+                    <img src="file:///G:/portfolio/images/media__1782638607648.jpg" alt="Saler Mobile App">
+                </div>
+                <div class="iphone-frame">
+                    <div class="dynamic-island"></div>
+                    <img src="file:///G:/portfolio/images/media__1782638609920.jpg" alt="Saler Mobile App">
+                </div>
+                <div class="iphone-frame">
+                    <div class="dynamic-island"></div>
+                    <img src="file:///G:/portfolio/images/media__1782638471711.jpg" alt="Saler Mobile App">
+                </div>
+            </div>
+        </div>
+
+        <!-- PieBoard -->
+        <div class="project">
+            <h3>PieBoard Max (Windows Desktop Application)</h3>
+            <div class="tech-stack">Technologies: C#, .NET 8, WPF / XAML</div>
+            <div class="project-desc">
+                An advanced productivity application built natively for Windows. Features an infinite digital canvas, custom ink/pen stroke rendering algorithms, and high-performance PDF manipulation utilizing the Pdfium engine. Designed for extremely low latency and high hardware efficiency.
+            </div>
+            <div class="images-container">
+                <div class="macbook-wrapper">
+                    <div class="macbook-frame">
+                        <div class="mac-header">
+                            <span class="dot close"></span>
+                            <span class="dot min"></span>
+                            <span class="dot max"></span>
+                        </div>
+                        <img src="file:///G:/portfolio/images/Screenshot%20(51).png" alt="PieBoard Max Desktop">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

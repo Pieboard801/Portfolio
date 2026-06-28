@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Developer Portfolio</title>
+    <meta name="description" content="Portfolio of a Full-Stack Developer specializing in Flutter, .NET WPF, and React/Node.js">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Portfolio<span class="dot-accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-socials">
+                <a href="#" class="coming-soon"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="coming-soon"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#contact" class="btn-primary-small">Let's Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">Available for new opportunities</div>
+            <h1 class="hero-title">Crafting Digital <br/> <span class="highlight-gradient">Experiences That Scale.</span></h1>
+            <p class="hero-subtitle">I am a Full-Stack Engineer specializing in building robust cross-platform applications, from high-performance Flutter mobile apps to advanced .NET Windows software and scalable web platforms.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="http://www.fiverr.com/s/BRQ5Xyy" target="_blank" class="btn-fiverr">Hire Me on Fiverr</a>
+                <a href="#contact" class="btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        
+        <!-- Abstract Background Elements -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="grid-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-desc">A brief introduction to who I am and what I do.</p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hello! I am a passionate and versatile Full-Stack Engineer with a strong background in developing robust applications across multiple platforms. With expertise in Flutter for mobile, .NET WPF for desktop, and modern web frameworks like React and Node.js, I bridge the gap between different technologies to create unified, high-performance digital ecosystems.</p>
+                <p>My journey in software development has been driven by a constant desire to learn and build tools that solve real-world problems. Whether it's designing a seamless user interface or architecting a scalable backend, I bring dedication and technical excellence to every project I undertake.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section (Bento Grid) -->
+    <section class="expertise" id="expertise">
+        <div class="section-header">
+            <h2 class="section-title">Technical Expertise</h2>
+            <p class="section-desc">Delivering end-to-end solutions across multiple technology stacks.</p>
+        </div>
+        
+        <div class="bento-grid">
+            <div class="bento-card col-span-2">
+                <div class="bento-icon"><i class="fa-brands fa-android"></i>&nbsp;<i class="fa-brands fa-flutter"></i></div>
+                <h3>Cross-Platform Mobile Apps</h3>
+                <p>Architecting and developing seamless, native-like mobile applications for iOS and Android using Flutter and Dart. Focusing on fluid animations, responsive UI, and state management (Provider/Riverpod).</p>
+            </div>
+            
+            <div class="bento-card">
+                <div class="bento-icon"><i class="fa-brands fa-windows"></i></div>
+                <h3>Desktop Software</h3>
+                <p>Building high-performance, complex Windows applications using C#, .NET WPF, and XAML with deep hardware integrations.</p>
+            </div>
+            
+            <div class="bento-card">
+                <div class="bento-icon"><i class="fa-brands fa-react"></i></div>
+                <h3>Modern Web Development</h3>
+                <p>Creating responsive, scalable web portals and dashboards using React, Vite, and Tailwind CSS.</p>
+            </div>
+            
+            <div class="bento-card col-span-2">
+                <div class="bento-icon"><i class="fa-solid fa-server"></i></div>
+                <h3>Backend & Cloud Infrastructure</h3>
+                <p>Designing secure, serverless architectures and APIs utilizing Node.js, Firebase, Supabase, and Cloudflare Workers. Implementing robust payment gateways and real-time database syncing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">A selection of recent applications I've developed.</p>
+        </div>
+        
+        <!-- Saler Project (Mobile & Web) -->
+        <div class="project-showcase reversed">
+            <div class="project-info">
+                <div class="project-category">Mobile & Web Ecosystem</div>
+                <h3>Saler Marketplace</h3>
+                <p>A comprehensive food delivery and restaurant management ecosystem. It features a consumer-facing Flutter mobile application for ordering, and Vite/React web dashboards for restaurant owners to manage inventory and sales. Integrated with Firebase for real-time updates, Supabase for scalable data storage, and Cashfree for seamless payment processing.</p>
+                <div class="tech-tags">
+                    <span>Flutter</span>
+                    <span>Firebase</span>
+                    <span>Supabase</span>
+                    <span>React/Vite</span>
+                </div>
+                <a href="#" class="project-link">View Case Study <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="project-mockup">
+                <!-- Apple 17 Pro Max Mobile Frame -->
+                <div class="iphone-frame">
+                    <div class="dynamic-island"></div>
+                    <div class="carousel-container">
+                        <div class="carousel-slide" id="saler-carousel">
+                            <img src="images/media__1782638607648.jpg" alt="Saler App 1">
+                            <img src="images/media__1782638609920.jpg" alt="Saler App 2">
+                            <img src="images/media__1782638471711.jpg" alt="Saler App 3">
+                            <img src="images/media__1782638471727.jpg" alt="Saler App 4">
+                            <img src="images/media__1782638471766.jpg" alt="Saler App 5">
+                        </div>
+                        <button id="prevBtn" class="carousel-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button id="nextBtn" class="carousel-btn right"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PieBoard Max Project (Desktop) -->
+        <div class="project-showcase">
+            <div class="project-info">
+                <div class="project-category">Windows Desktop Application</div>
+                <h3>PieBoard Max</h3>
+                <p>An advanced, feature-rich productivity application built natively for Windows. Developed using C# and .NET WPF, it features an infinite digital canvas, custom ink/pen stroke rendering algorithms, and high-performance PDF manipulation utilizing the Pdfium engine. Designed for extremely low latency and high hardware efficiency.</p>
+                <div class="tech-tags">
+                    <span>C#</span>
+                    <span>.NET 8</span>
+                    <span>WPF / XAML</span>
+                </div>
+                <a href="#" class="project-link">View Case Study <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="project-mockup">
+                <!-- Desktop Window Frame -->
+                <div class="macbook-frame">
+                    <div class="mac-header">
+                        <span class="dot close"></span>
+                        <span class="dot min"></span>
+                        <span class="dot max"></span>
+                    </div>
+                    <div class="carousel-container">
+                        <div class="carousel-slide" id="pieboard-carousel">
+                            <img src="images/Screenshot (51).png" alt="PieBoard Max 1">
+                            <img src="images/Screenshot (52).png" alt="PieBoard Max 2">
+                            <img src="images/Screenshot (53).png" alt="PieBoard Max 3">
+                            <img src="images/Screenshot (54).png" alt="PieBoard Max 4">
+                            <img src="images/Screenshot (72).png" alt="PieBoard Max 5">
+                        </div>
+                        <button id="pie-prevBtn" class="carousel-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button id="pie-nextBtn" class="carousel-btn right"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Job Alert Project (Web) -->
+        <div class="project-showcase reversed">
+            <div class="project-info">
+                <div class="project-category">Web Platform</div>
+                <h3>Job Alert Portal</h3>
+                <p>A fast, SEO-optimized web platform delivering real-time job notifications and career updates. Engineered with modern web standards to ensure a seamless, highly responsive user experience across all devices, handling high traffic with minimal load times.</p>
+                <div class="tech-tags">
+                    <span>Web Architecture</span>
+                    <span>SEO Optimization</span>
+                    <span>Responsive UI</span>
+                </div>
+                <a href="https://sarkariupdates.insforge.site/" target="_blank" class="project-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="project-mockup">
+                <!-- Desktop Browser Frame -->
+                <div class="macbook-frame">
+                    <div class="mac-header">
+                        <span class="dot close"></span>
+                        <span class="dot min"></span>
+                        <span class="dot max"></span>
+                    </div>
+                    <!-- Iframe loading the live website -->
+                    <iframe src="https://sarkariupdates.insforge.site/" style="width: 100%; height: 100%; border: none; background-color: #fff;"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-card">
+            <h2>Ready to start your next project?</h2>
+            <p>I am currently available for freelance projects and full-time opportunities. Let's discuss how my technical expertise can help bring your vision to life.</p>
+            <div class="contact-methods">
+                <a href="http://www.fiverr.com/s/BRQ5Xyy" target="_blank" class="contact-btn fiverr-btn"><i class="fa-solid fa-handshake"></i> Hire Me on Fiverr</a>
+                <a href="#" class="contact-btn email-btn coming-soon"><i class="fa-regular fa-envelope"></i> Send an Email</a>
+                <a href="#" class="contact-btn linkedin-btn coming-soon"><i class="fa-brands fa-linkedin"></i> LinkedIn Message</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Portfolio<span class="dot-accent">.</span></div>
+            <p class="footer-text">&copy; 2026. Designed and developed with precision.</p>
+            <div class="footer-links">
+                <a href="#" class="coming-soon"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="coming-soon"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="coming-soon"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
